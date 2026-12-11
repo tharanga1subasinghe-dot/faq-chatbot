@@ -1,0 +1,56 @@
+{
+  "business": {
+    "name": "Bean & Brew Coffee House",
+    "description": "A neighbourhood coffee shop serving specialty coffee, tea, fresh pastries and light lunches.",
+    "address": "42 Market Street, Springfield",
+    "phone": "(555) 123-4567",
+    "email": "hello@beanandbrew.example",
+    "hours": {
+      "Monday-Friday": "7:00 AM - 7:00 PM",
+      "Saturday": "8:00 AM - 6:00 PM",
+      "Sunday": "9:00 AM - 3:00 PM"
+    }
+  },
+  "faqs": [
+    {
+      "question": "Do you offer dairy-free milk?",
+      "answer": "Yes. We offer oat, almond and soy milk at no extra charge."
+    },
+    {
+      "question": "Do you have Wi-Fi?",
+      "answer": "Yes, free Wi-Fi is available for all customers. Ask the barista for the password."
+    },
+    {
+      "question": "Can I order ahead or online?",
+      "answer": "Yes. You can order ahead by phone or through our website and pick up at the counter."
+    },
+    {
+      "question": "Do you deliver?",
+      "answer": "We deliver within 3 miles through our delivery partners. Delivery is available from 10:00 AM to 5:00 PM."
+    },
+    {
+      "question": "Do you have gluten-free options?",
+      "answer": "Yes. We have gluten-free muffins and brownies daily. They are prepared in a shared kitchen, so we cannot guarantee they are free from traces of gluten."
+    },
+    {
+      "question": "Is there parking?",
+      "answer": "There is free street parking on Market Street and a public car park two minutes' walk away."
+    },
+    {
+      "question": "Are pets allowed?",
+      "answer": "Dogs are welcome on our outdoor patio. Only service animals are allowed inside."
+    },
+    {
+      "question": "Do you have a loyalty program?",
+      "answer": "Yes. Get a stamp with every drink and your 10th drink is free. Ask for a loyalty card at the counter."
+    },
+    {
+      "question": "Can I book the space for a private event?",
+      "answer": "Yes. Our back room seats up to 20 people and can be booked for evening events. Email us to check availability."
+    },
+    {
+      "question": "What payment methods do you accept?",
+      "answer": "We accept all major credit and debit cards, Apple Pay, Google Pay and cash."
+    }
+  ]
+}
